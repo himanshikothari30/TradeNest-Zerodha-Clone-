@@ -1,19 +1,20 @@
 
 
+
 import React from "react";
-import { Link } from "react-router-dom";    
+import { Link } from "react-router-dom";
 
 function Navbar() {
   return (
     <nav className="navbar navbar-expand-md bg-white border-bottom">
       <div className="container">
 
-        {/* Logo - Left */}
+        {/* Logo */}
         <Link className="navbar-brand" to="/">
           <img
             src="/media/images/logo.svg"
-            alt="Trader's Logo"
-            style={{ width: "300px" }}
+            alt="TradeNest Logo"
+            style={{ width: "250px" }}
           />
         </Link>
 
@@ -30,60 +31,53 @@ function Navbar() {
           <span className="navbar-toggler-icon"></span>
         </button>
 
-        {/* Right Side Navbar */}
+        {/* Navigation Links */}
         <div className="collapse navbar-collapse" id="navbarContent">
+          <ul className="navbar-nav align-items-md-center ms-auto">
 
-          <form className="d-flex align-items-center ms-auto">
+            <li className="nav-item">
+              <Link className="nav-link" to="/">
+                Home
+              </Link>
+            </li>
 
-            <ul className="navbar-nav align-items-md-center">
+            <li className="nav-item">
+              <Link className="nav-link" to="/about">
+                About
+              </Link>
+            </li>
 
-              <li className="nav-item">
-                <Link className="nav-link" to="/signup">
-                  Signup
-                </Link>
-              </li>
-             <li className="nav-item">
-  <Link className="nav-link" to="/login">
-    Login
-  </Link>
-</li>
+            <li className="nav-item">
+              <Link className="nav-link" to="/products">
+                Products
+              </Link>
+            </li>
 
-              <li className="nav-item">
-                <Link className="nav-link" to="/about">
-                  About
-                </Link>
-              </li>
+            <li className="nav-item">
+              <Link className="nav-link" to="/pricing">
+                Pricing
+              </Link>
+            </li>
 
-              <li className="nav-item">
-                <Link className="nav-link" to="/products">
-                  Products
-                </Link>
-              </li>
+            <li className="nav-item">
+              <Link className="nav-link" to="/support">
+                Support
+              </Link>
+            </li>
 
-              <li className="nav-item">
-                <Link className="nav-link" to="/pricing">
-                  Pricing
-                </Link>
-              </li>
+            <li className="nav-item">
+              <Link className="nav-link" to="/login">
+                Login
+              </Link>
+            </li>
 
-              <li className="nav-item">
-                <Link className="nav-link" to="/support">
-                  Support
-                </Link>
-              </li>
+            <li className="nav-item ms-md-2">
+              <Link className="btn btn-primary px-3" to="/signup">
+                Sign Up
+              </Link>
+            </li>
 
-            </ul>
-
-            {/* Hamburger Icon */}
-            <button
-              className="btn border-0 ms-3"
-              type="button"
-              aria-label="Menu"
-            >
-              <i className="fa-solid fa-bars fa-lg"></i>
-            </button>
-
-          </form>
+          </ul>
         </div>
 
       </div>

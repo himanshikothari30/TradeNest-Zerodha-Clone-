@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import './index.css';
 
 import Navbar from './landing_page/Navbar';
+import Login from './landing_page/login/Login';
 
 import HomePage from './landing_page/home/HomePage';
 import About from './landing_page/about/AboutPage';
@@ -30,6 +31,7 @@ root.render(
             <Route path="/pricing" element={<Pricing />} />
             <Route path="/signup" element={<Signup />} />
             <Route path="/support" element={<SupportPage />} />
+            <Route path="/login" element={<Login />} />
             <Route path="*" element={<NotFound />} />
         </Routes>
     </BrowserRouter>

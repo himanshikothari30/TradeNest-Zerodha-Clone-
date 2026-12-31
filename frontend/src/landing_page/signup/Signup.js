@@ -31,15 +31,15 @@ function Signup() {
 
     try {
       const response = await fetch(
-        "http://localhost:3002/signup",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify(formData),
-        }
-      );
+  "https://tradenest-zerodha-clone.onrender.com/signup",
+  {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(formData),
+  }
+);
 
       const data = await response.json();
 

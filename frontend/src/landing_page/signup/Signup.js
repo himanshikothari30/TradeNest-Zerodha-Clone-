@@ -1,12 +1,10 @@
 
 
 
+
 import React, { useState } from "react";
-import { useNavigate } from "react-router-dom";
 
 function Signup() {
-  const navigate = useNavigate();
-
   const [formData, setFormData] = useState({
     fullName: "",
     email: "",
@@ -31,15 +29,15 @@ function Signup() {
 
     try {
       const response = await fetch(
-  "https://tradenest-zerodha-clone.onrender.com/signup",
-  {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify(formData),
-  }
-);
+        "https://tradenest-zerodha-clone.onrender.com/signup",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(formData),
+        }
+      );
 
       const data = await response.json();
 
@@ -48,7 +46,10 @@ function Signup() {
       }
 
       alert("Account created successfully!");
-      window.location.href = "https://trade-nest-zerodha-clone-o4a8.vercel.app/login";
+
+      // Redirect to Login page on landing website
+      window.location.href =
+        "https://trade-nest-zerodha-clone.vercel.app/login";
 
     } catch (error) {
       setMessage(error.message);
@@ -135,7 +136,9 @@ function Signup() {
 
           <p className="text-muted text-center mt-4">
             Already have an account?{" "}
-            <a href="/login">Login</a>
+            <a href="https://trade-nest-zerodha-clone.vercel.app/login">
+              Login
+            </a>
           </p>
 
         </div>
